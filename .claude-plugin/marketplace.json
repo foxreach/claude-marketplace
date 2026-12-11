@@ -1,0 +1,47 @@
+{
+  "name": "foxreach-marketplace",
+  "owner": {
+    "name": "FoxReach",
+    "email": "support@foxreach.io"
+  },
+  "metadata": {
+    "description": "Claude plugins for the FoxReach cold email outreach platform. The plugin itself lives in foxreach/foxreach-claude-plugin.",
+    "version": "2.4.0"
+  },
+  "plugins": [
+    {
+      "name": "foxreach",
+      "source": {
+        "source": "github",
+        "repo": "foxreach/foxreach-claude-plugin"
+      },
+      "description": "Run FoxReach cold email outreach from Claude: campaign results, inbox replies, leads, sequences, templates and sending accounts. Opt-outs are honored automatically: a contact who unsubscribes is stopped in every campaign and added to your block list.",
+      "version": "2.4.0",
+      "author": {
+        "name": "FoxReach",
+        "email": "support@foxreach.io",
+        "url": "https://www.foxreach.io"
+      },
+      "homepage": "https://www.foxreach.io",
+      "repository": "https://github.com/foxreach/foxreach-claude-plugin",
+      "license": "MIT",
+      "keywords": [
+        "foxreach",
+        "cold-email",
+        "outreach",
+        "sales",
+        "leads",
+        "campaigns",
+        "inbox"
+      ],
+      "category": "api-integration",
+      "tags": [
+        "email",
+        "outreach",
+        "crm",
+        "leads",
+        "campaigns"
+      ]
+    }
+  ]
+}
